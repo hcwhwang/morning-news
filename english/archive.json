@@ -162,5 +162,87 @@
       "en": "I had a great time today.",
       "ko": "오늘 정말 즐거웠어."
     }
+  ],
+  "2026-11-29": [
+    {
+      "en": "Could you hold the door for me?",
+      "ko": "문 좀 잡아 주시겠어요?"
+    },
+    {
+      "en": "How do I connect to the Wi-Fi?",
+      "ko": "와이파이에 어떻게 연결하나요?"
+    },
+    {
+      "en": "I think you have the wrong number.",
+      "ko": "전화 잘못 거신 것 같아요."
+    },
+    {
+      "en": "Can you hear me clearly?",
+      "ko": "내 목소리 잘 들려?"
+    },
+    {
+      "en": "What time do you close?",
+      "ko": "몇 시에 문 닫으세요?"
+    },
+    {
+      "en": "I'd like to return this item.",
+      "ko": "이 물건을 반품하고 싶어요."
+    },
+    {
+      "en": "Can I pay by card?",
+      "ko": "카드로 결제할 수 있나요?"
+    },
+    {
+      "en": "I'm allergic to peanuts.",
+      "ko": "저는 땅콩 알레르기가 있어요."
+    },
+    {
+      "en": "This soup is too hot to eat yet.",
+      "ko": "이 수프는 아직 너무 뜨거워서 먹기 힘들어."
+    },
+    {
+      "en": "Help yourself to some fruit.",
+      "ko": "과일 좀 편하게 먹어."
+    },
+    {
+      "en": "Would you mind opening the window?",
+      "ko": "창문 좀 열어 주시겠어요?"
+    },
+    {
+      "en": "The light bulb needs replacing.",
+      "ko": "전구를 갈아야겠어."
+    },
+    {
+      "en": "I need to hang up the laundry.",
+      "ko": "빨래를 널어야 해."
+    },
+    {
+      "en": "Let's take turns washing the dishes.",
+      "ko": "우리 번갈아 가면서 설거지하자."
+    },
+    {
+      "en": "Do you have any plans for the weekend?",
+      "ko": "주말에 무슨 계획 있어?"
+    },
+    {
+      "en": "I haven't seen you in ages.",
+      "ko": "정말 오랜만이야."
+    },
+    {
+      "en": "That reminds me of my childhood.",
+      "ko": "그걸 보니 어린 시절이 생각나."
+    },
+    {
+      "en": "I'm having trouble falling asleep.",
+      "ko": "잠이 잘 안 와."
+    },
+    {
+      "en": "You should take a break.",
+      "ko": "좀 쉬는 게 좋겠어."
+    },
+    {
+      "en": "Don't worry, everyone makes mistakes.",
+      "ko": "걱정하지 마, 누구나 실수하잖아."
+    }
   ]
 }
