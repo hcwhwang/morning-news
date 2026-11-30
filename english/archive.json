@@ -244,5 +244,87 @@
       "en": "Don't worry, everyone makes mistakes.",
       "ko": "걱정하지 마, 누구나 실수하잖아."
     }
+  ],
+  "2026-11-30": [
+    {
+      "en": "Where is the nearest pharmacy?",
+      "ko": "가장 가까운 약국이 어디에 있나요?"
+    },
+    {
+      "en": "I'd like to make an appointment for tomorrow.",
+      "ko": "내일로 예약하고 싶어요."
+    },
+    {
+      "en": "My throat feels dry.",
+      "ko": "목이 건조해."
+    },
+    {
+      "en": "Could you help me carry this box?",
+      "ko": "이 상자 옮기는 것 좀 도와주시겠어요?"
+    },
+    {
+      "en": "I'll pick you up at the station.",
+      "ko": "역으로 데리러 갈게."
+    },
+    {
+      "en": "We should leave before rush hour.",
+      "ko": "출퇴근 시간 전에 출발하는 게 좋겠어."
+    },
+    {
+      "en": "How long does it take to walk there?",
+      "ko": "거기까지 걸어서 얼마나 걸리나요?"
+    },
+    {
+      "en": "I think we missed our stop.",
+      "ko": "우리 내릴 정류장을 지나친 것 같아."
+    },
+    {
+      "en": "Please take off your shoes at the door.",
+      "ko": "현관에서 신발을 벗어 주세요."
+    },
+    {
+      "en": "Make yourself at home.",
+      "ko": "편하게 있어."
+    },
+    {
+      "en": "There's some leftover pizza in the fridge.",
+      "ko": "냉장고에 남은 피자가 좀 있어."
+    },
+    {
+      "en": "This tastes better than I expected.",
+      "ko": "이거 생각보다 맛있네."
+    },
+    {
+      "en": "Could I have a glass of water?",
+      "ko": "물 한 잔 주시겠어요?"
+    },
+    {
+      "en": "Let's split the bill.",
+      "ko": "각자 나눠서 계산하자."
+    },
+    {
+      "en": "I'm saving up for a new laptop.",
+      "ko": "새 노트북을 사려고 돈을 모으고 있어."
+    },
+    {
+      "en": "Do you know where the lost and found is?",
+      "ko": "분실물 센터가 어디인지 아세요?"
+    },
+    {
+      "en": "I accidentally deleted the photo.",
+      "ko": "실수로 사진을 지웠어."
+    },
+    {
+      "en": "Could you send me the address?",
+      "ko": "주소 좀 보내 주시겠어요?"
+    },
+    {
+      "en": "You did a great job.",
+      "ko": "정말 잘했어."
+    },
+    {
+      "en": "I'll keep that in mind.",
+      "ko": "그 점 기억해 둘게."
+    }
   ]
 }
