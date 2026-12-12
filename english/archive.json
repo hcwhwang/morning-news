@@ -1228,5 +1228,87 @@
       "en": "I'll leave the choice up to you.",
       "ko": "선택은 너에게 맡길게."
     }
+  ],
+  "2026-12-12": [
+    {
+      "en": "The power went out for a few minutes.",
+      "ko": "몇 분 동안 정전이 됐어."
+    },
+    {
+      "en": "I opened the windows to air out the room.",
+      "ko": "방을 환기하려고 창문을 열었어."
+    },
+    {
+      "en": "The vacuum cleaner bag is full.",
+      "ko": "청소기 먼지 봉투가 꽉 찼어."
+    },
+    {
+      "en": "Let the tea steep for three minutes.",
+      "ko": "차를 3분 동안 우려."
+    },
+    {
+      "en": "I like to dip my bread in olive oil.",
+      "ko": "나는 빵을 올리브유에 찍어 먹는 걸 좋아해."
+    },
+    {
+      "en": "Could we order one dish at a time?",
+      "ko": "음식을 한 가지씩 주문해도 될까요?"
+    },
+    {
+      "en": "Does this restaurant take reservations?",
+      "ko": "이 식당은 예약을 받나요?"
+    },
+    {
+      "en": "This jacket has an inside pocket.",
+      "ko": "이 재킷에는 안주머니가 있어."
+    },
+    {
+      "en": "How long is the warranty on this?",
+      "ko": "이 제품의 보증 기간은 얼마나 되나요?"
+    },
+    {
+      "en": "Can I get a refund if I keep the receipt?",
+      "ko": "영수증을 보관하면 환불받을 수 있나요?"
+    },
+    {
+      "en": "I need to renew my library card.",
+      "ko": "도서관 회원증을 갱신해야 해."
+    },
+    {
+      "en": "The train doors open on the left.",
+      "ko": "열차 문은 왼쪽으로 열려요."
+    },
+    {
+      "en": "Please let people get off before you get on.",
+      "ko": "사람들이 먼저 내린 다음에 타 주세요."
+    },
+    {
+      "en": "There is a speed bump ahead.",
+      "ko": "앞에 과속 방지턱이 있어."
+    },
+    {
+      "en": "My headphones are tangled again.",
+      "ko": "이어폰 줄이 또 엉켰어."
+    },
+    {
+      "en": "I put my phone on airplane mode.",
+      "ko": "휴대폰을 비행기 모드로 해 뒀어."
+    },
+    {
+      "en": "I tend to bite my nails when I get nervous.",
+      "ko": "긴장하면 손톱을 물어뜯는 버릇이 있어."
+    },
+    {
+      "en": "I could use some company.",
+      "ko": "누가 좀 같이 있어 주면 좋겠어."
+    },
+    {
+      "en": "You seem quieter than usual today.",
+      "ko": "오늘은 평소보다 말이 없는 것 같아."
+    },
+    {
+      "en": "That is not what I meant.",
+      "ko": "내가 뜻한 건 그게 아니야."
+    }
   ]
 }
